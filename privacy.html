@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kitaplık — Privacy Policy &amp; Support / Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --surface-2: #F1EFEA;
+      --ink: #141416;
+      --muted: #5F5E59;
+      --border: rgba(20, 20, 22, 0.08);
+      --lime: #B8F35B;
+      --lime-ink: #141416;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111114;
+        --surface: #1B1B20;
+        --surface-2: #26262D;
+        --ink: #F5F4F0;
+        --muted: #A1A0A8;
+        --border: rgba(255, 255, 255, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #C7F86E, #9CE638);
+      color: var(--lime-ink);
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      font-weight: 800;
+    }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: -0.4px;
+    }
+    .sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface-2);
+      padding: 4px;
+      border-radius: 999px;
+      gap: 4px;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--lime);
+      color: var(--lime-ink);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      letter-spacing: -0.2px;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li:last-child, p:last-child { margin-bottom: 0; }
+    strong { color: var(--ink); }
+    .pill {
+      display: inline-block;
+      background: var(--lime);
+      color: var(--lime-ink);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    a { color: inherit; font-weight: 600; }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="badge">K</div>
+        <div>
+          <h1>Kitaplık</h1>
+          <p class="sub" id="subtitle">Privacy Policy &amp; Support</p>
+        </div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <main id="content-en">
+      <section class="card">
+        <span class="pill">Data Not Collected</span>
+        <h2>Privacy Summary</h2>
+        <p><strong>Kitaplık</strong> is a local-first personal library app. We do not collect, sell, track, or store your personal data on our servers. All of your books, reading progress, quotes, notes, custom lists, badges, and bookshelf layouts remain stored privately on your device.</p>
+      </section>
+
+      <section class="card">
+        <h2>Permissions &amp; Device Access</h2>
+        <ul>
+          <li><strong>Camera:</strong> Used solely on-device to scan ISBN barcodes on the back of books. No photos or video are recorded or uploaded.</li>
+          <li><strong>Photo Library (PhotosPicker):</strong> Used only when you explicitly pick a custom cover image for a book. Selected images are stored locally on your device.</li>
+          <li><strong>Notifications (Optional):</strong> Used only if you enable the optional local daily reading reminder. Notifications are scheduled locally on your device.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Book Metadata Lookup</h2>
+        <p>When you scan an ISBN barcode or search for a book by title/author, the app sends only the ISBN or search query to public book catalog APIs (<strong>Google Books API</strong> and <strong>Open Library API</strong>) to fetch public book metadata and cover artwork. No account identifier or personal information is included in these requests.</p>
+      </section>
+
+      <section class="card">
+        <h2>Backups &amp; Data Control</h2>
+        <p>You can export your entire library as JSON or CSV at any time from <strong>Settings &rarr; Backup</strong>, or delete your data by removing books or uninstalling the app.</p>
+      </section>
+
+      <section class="card" id="support-en">
+        <h2>Support &amp; Contact</h2>
+        <p>For questions, bug reports, or feedback about Kitaplık, please open an issue or reach out via our GitHub page:</p>
+        <p><a href="https://github.com/Furkanf/kitaplik-legal/issues" target="_blank" rel="noopener">github.com/Furkanf/kitaplik-legal/issues</a></p>
+      </section>
+    </main>
+
+    <!-- TURKISH -->
+    <main id="content-tr" class="hidden">
+      <section class="card">
+        <span class="pill">Veri Toplanmaz</span>
+        <h2>Gizlilik Özeti</h2>
+        <p><strong>Kitaplık</strong>, tamamen cihaz öncelikli (local-first) bir kişisel kitaplık uygulamasıdır. Kişisel verilerinizi toplamaz, takip etmez, satmaz veya kendi sunucularımızda saklamayız. Kitaplarınız, okuma ilerlemeniz, notlarınız, alıntılarınız, özel listeleriniz, rozetleriniz ve raf düzeniniz yalnızca kendi cihazınızda saklanır.</p>
+      </section>
+
+      <section class="card">
+        <h2>İzinler ve Cihaz Erişimi</h2>
+        <ul>
+          <li><strong>Kamera:</strong> Yalnızca kitapların arkasındaki ISBN barkodlarını cihaz üzerinde okumak için kullanılır. Hiçbir görüntü kaydedilmez veya sunucuya gönderilmez.</li>
+          <li><strong>Fotoğraflar (PhotosPicker):</strong> Yalnızca bir kitap için manuel olarak özel kapak seçtiğinizde kullanılır; seçtiğiniz görsel yalnızca cihazınızda saklanır.</li>
+          <li><strong>Bildirimler (İsteğe Bağlı):</strong> Yalnızca isteğe bağlı günlük okuma hatırlatıcısını açtığınızda cihaz üzerinde yerel bildirim planlamak için kullanılır.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Kitap Bilgisi Sorgulama</h2>
+        <p>Bir ISBN barkodu okuttuğunuzda veya kitap/yazar aradığınızda uygulama, kapak ve kitap künyesini getirmek için yalnızca ilgili ISBN veya arama metnini herkese açık kitap kataloglarına (<strong>Google Books API</strong> ve <strong>Open Library API</strong>) iletir. Bu sorgulara hiçbir kişisel veri veya kullanıcı kimliği eklenmez.</p>
+      </section>
+
+      <section class="card">
+        <h2>Yedekleme ve Veri Kontrolü</h2>
+        <p>Tüm kitaplığınızı dilediğiniz zaman <strong>Ayarlar &rarr; Yedekleme</strong> üzerinden JSON veya CSV olarak dışa aktarabilir; kitapları silerek ya da uygulamayı kaldırarak tüm verilerinizi cihazınızdan tamamen silebilirsiniz.</p>
+      </section>
+
+      <section class="card" id="support-tr">
+        <h2>Destek ve İletişim</h2>
+        <p>Soru, hata bildirimi veya önerileriniz için GitHub destek sayfamız üzerinden bize ulaşabilirsiniz:</p>
+        <p><a href="https://github.com/Furkanf/kitaplik-legal/issues" target="_blank" rel="noopener">github.com/Furkanf/kitaplik-legal/issues</a></p>
+      </section>
+    </main>
+
+    <footer>
+      Last updated / Son güncelleme: 2026 &middot; Kitaplık for iOS
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('subtitle').textContent =
+        lang === 'tr' ? 'Gizlilik Politikası ve Destek' : 'Privacy Policy & Support';
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('tr')) {
+      setLang('tr');
+    }
+  </script>
+</body>
+</html>
